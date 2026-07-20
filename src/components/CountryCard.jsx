@@ -5,18 +5,20 @@ function CountryCard({ country }) {
   const navigate = useNavigate();
 
   function handleClick() {
-    navigate(`/country/${country.name.common}`);
+    navigate(`/country/${country.names.common}`);
   }
 
   return (
     <div className="country-card" onClick={handleClick}>
-      <img 
-        src={country.flags.svg} 
-        alt={country.flags.alt || `Flag of ${country.name.common}`}
-        className="country-flag" 
-      />
+      {country.flag.url_svg && (
+        <img 
+          src={country.flag.url_svg} 
+          alt={country.flag.description || `Flag of ${country.names.common}`}
+          className="country-flag" 
+        />
+      )}
       <div className="country-info">
-        <h3>{country.name.common}</h3>
+        <h3>{country.names.common}</h3>
         <p>{country.region}</p>
       </div>
     </div>

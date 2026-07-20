@@ -13,10 +13,14 @@ function Home() {
   const [search, setSearch] = useState("");
 
   const url = region
-    ? `https://restcountries.com/v3.1/region/${region}?fields=name,flags,region,cca2,latlng`
-    : `https://restcountries.com/v3.1/all?fields=name,flags,region,cca2,latlng`;
+    ? `https://api.restcountries.com/countries/v5?region=${region}&fields=names,flag,region,codes,coordinates`
+    : `https://api.restcountries.com/countries/v5?fields=names,flag,region,codes,coordinates`;
 
-  const { data, loading, error } = useFetch(url);
+  const { data, loading, error } = useFetch(url, {
+    headers: {
+      'Authorization': `Bearer ${import.meta.env.VITE_COUNTRIES_API_KEY}`
+    }
+  });
 
   return (
     <div className="home">
@@ -62,14 +66,14 @@ function Home() {
         <div className="country-grid">
           {data
             .filter(country =>
-              country.name.common.toLowerCase().includes(search.toLowerCase())
+              country.names.common.toLowerCase().includes(search.toLowerCase())
             )  
-            .sort((a, b) => a.name.common.localeCompare(b.name.common))
+            .sort((a, b) => a.names.common.localeCompare(b.names.common))
             .map(country => (
-              <CountryCard key={country.cca2} country={country} />
+              <CountryCard key={country.codes?.alpha_2 || country.names.common} country={country} />
             ))}
           {data.filter(country => 
-            country.name.common.toLowerCase().includes(search.toLowerCase())
+            country.names.common.toLowerCase().includes(search.toLowerCase())
           ).length === 0 && (
             <div className="empty-state">
               <span>🌍</span>

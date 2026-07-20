@@ -22,8 +22,8 @@ function WorldMap({ countries }) {
 
     if (countries) {
       countries.forEach(country => {
-        const name = country.name.common;
-        const flag = country.flags.svg;
+        const name = country.names.common;
+        const flag = country.flag.url_svg;
 
         const icon = L.divIcon({
           className: '',
@@ -32,8 +32,8 @@ function WorldMap({ countries }) {
           iconAnchor: [12, 8]
         });
 
-        if (country.latlng) {
-          L.marker(country.latlng, { icon })
+        if (country.coordinates) {
+          L.marker([country.coordinates.lat, country.coordinates.lng], { icon })
             .addTo(map)
             .bindTooltip(name)
             .on('click', () => navigate(`/country/${name}`));
