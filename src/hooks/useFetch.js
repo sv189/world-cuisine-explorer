@@ -17,7 +17,7 @@ function useFetch(url, options = {}) {
         return res.json();
       })
       .then(json => {
-        setData(json.data.objects);
+        setData(json);
         setLoading(false);
       })
       .catch(err => {

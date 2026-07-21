@@ -16,12 +16,14 @@ function Home() {
     ? `https://api.restcountries.com/countries/v5?region=${region}&fields=names,flag,region,codes,coordinates`
     : `https://api.restcountries.com/countries/v5?fields=names,flag,region,codes,coordinates`;
 
-  const { data, loading, error } = useFetch(url, {
+  const { data: rawData, loading, error } = useFetch(url, {
     headers: {
       'Authorization': `Bearer ${import.meta.env.VITE_COUNTRIES_API_KEY}`
     }
   });
 
+  const data = rawData?.data?.objects || null;
+  
   return (
     <div className="home">
       <div className="hero">
