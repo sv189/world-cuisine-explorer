@@ -1,0 +1,3154 @@
+[
+  {
+    "names": {
+      "common": "Afghanistan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/af.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "AF"
+    },
+    "coordinates": {
+      "lat": 33,
+      "lng": 65
+    }
+  },
+  {
+    "names": {
+      "common": "Albania"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/al.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "AL"
+    },
+    "coordinates": {
+      "lat": 41,
+      "lng": 20
+    }
+  },
+  {
+    "names": {
+      "common": "Algeria"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/dz.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "DZ"
+    },
+    "coordinates": {
+      "lat": 28,
+      "lng": 3
+    }
+  },
+  {
+    "names": {
+      "common": "Andorra"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ad.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "AD"
+    },
+    "coordinates": {
+      "lat": 42.5,
+      "lng": 1.5
+    }
+  },
+  {
+    "names": {
+      "common": "Angola"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ao.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "AO"
+    },
+    "coordinates": {
+      "lat": -12.5,
+      "lng": 18.5
+    }
+  },
+  {
+    "names": {
+      "common": "Antigua and Barbuda"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ag.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "AG"
+    },
+    "coordinates": {
+      "lat": 17.05,
+      "lng": -61.8
+    }
+  },
+  {
+    "names": {
+      "common": "Argentina"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ar.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "AR"
+    },
+    "coordinates": {
+      "lat": -34,
+      "lng": -64
+    }
+  },
+  {
+    "names": {
+      "common": "Armenia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/am.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "AM"
+    },
+    "coordinates": {
+      "lat": 40,
+      "lng": 45
+    }
+  },
+  {
+    "names": {
+      "common": "Australia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/au.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "AU"
+    },
+    "coordinates": {
+      "lat": -27,
+      "lng": 133
+    }
+  },
+  {
+    "names": {
+      "common": "Austria"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/at.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "AT"
+    },
+    "coordinates": {
+      "lat": 47.33333333,
+      "lng": 13.33333333
+    }
+  },
+  {
+    "names": {
+      "common": "Azerbaijan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/az.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "AZ"
+    },
+    "coordinates": {
+      "lat": 40.5,
+      "lng": 47.5
+    }
+  },
+  {
+    "names": {
+      "common": "Bahamas"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bs.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "BS"
+    },
+    "coordinates": {
+      "lat": 24.25,
+      "lng": -76
+    }
+  },
+  {
+    "names": {
+      "common": "Bahrain"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bh.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "BH"
+    },
+    "coordinates": {
+      "lat": 26,
+      "lng": 50.55
+    }
+  },
+  {
+    "names": {
+      "common": "Bangladesh"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bd.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "BD"
+    },
+    "coordinates": {
+      "lat": 24,
+      "lng": 90
+    }
+  },
+  {
+    "names": {
+      "common": "Barbados"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bb.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "BB"
+    },
+    "coordinates": {
+      "lat": 13.16666666,
+      "lng": -59.53333333
+    }
+  },
+  {
+    "names": {
+      "common": "Belarus"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/by.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "BY"
+    },
+    "coordinates": {
+      "lat": 53,
+      "lng": 28
+    }
+  },
+  {
+    "names": {
+      "common": "Belgium"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/be.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "BE"
+    },
+    "coordinates": {
+      "lat": 50.83333333,
+      "lng": 4
+    }
+  },
+  {
+    "names": {
+      "common": "Belize"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bz.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "BZ"
+    },
+    "coordinates": {
+      "lat": 17.25,
+      "lng": -88.75
+    }
+  },
+  {
+    "names": {
+      "common": "Benin"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bj.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "BJ"
+    },
+    "coordinates": {
+      "lat": 9.5,
+      "lng": 2.25
+    }
+  },
+  {
+    "names": {
+      "common": "Bhutan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bt.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "BT"
+    },
+    "coordinates": {
+      "lat": 27.5,
+      "lng": 90.5
+    }
+  },
+  {
+    "names": {
+      "common": "Bolivia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bo.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "BO"
+    },
+    "coordinates": {
+      "lat": -17,
+      "lng": -65
+    }
+  },
+  {
+    "names": {
+      "common": "Bosnia and Herzegovina"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ba.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "BA"
+    },
+    "coordinates": {
+      "lat": 44,
+      "lng": 18
+    }
+  },
+  {
+    "names": {
+      "common": "Botswana"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bw.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "BW"
+    },
+    "coordinates": {
+      "lat": -22,
+      "lng": 24
+    }
+  },
+  {
+    "names": {
+      "common": "Brazil"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/br.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "BR"
+    },
+    "coordinates": {
+      "lat": -10,
+      "lng": -55
+    }
+  },
+  {
+    "names": {
+      "common": "Brunei"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bn.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "BN"
+    },
+    "coordinates": {
+      "lat": 4.5,
+      "lng": 114.66666666
+    }
+  },
+  {
+    "names": {
+      "common": "Bulgaria"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bg.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "BG"
+    },
+    "coordinates": {
+      "lat": 43,
+      "lng": 25
+    }
+  },
+  {
+    "names": {
+      "common": "Burkina Faso"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bf.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "BF"
+    },
+    "coordinates": {
+      "lat": 13,
+      "lng": -2
+    }
+  },
+  {
+    "names": {
+      "common": "Burundi"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/bi.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "BI"
+    },
+    "coordinates": {
+      "lat": -3.5,
+      "lng": 30
+    }
+  },
+  {
+    "names": {
+      "common": "Cambodia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/kh.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "KH"
+    },
+    "coordinates": {
+      "lat": 13,
+      "lng": 105
+    }
+  },
+  {
+    "names": {
+      "common": "Cameroon"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cm.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "CM"
+    },
+    "coordinates": {
+      "lat": 6,
+      "lng": 12
+    }
+  },
+  {
+    "names": {
+      "common": "Canada"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ca.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "CA"
+    },
+    "coordinates": {
+      "lat": 60,
+      "lng": -95
+    }
+  },
+  {
+    "names": {
+      "common": "Cape Verde"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cv.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "CV"
+    },
+    "coordinates": {
+      "lat": 16,
+      "lng": -24
+    }
+  },
+  {
+    "names": {
+      "common": "Central African Republic"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cf.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "CF"
+    },
+    "coordinates": {
+      "lat": 7,
+      "lng": 21
+    }
+  },
+  {
+    "names": {
+      "common": "Chad"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/td.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "TD"
+    },
+    "coordinates": {
+      "lat": 15,
+      "lng": 19
+    }
+  },
+  {
+    "names": {
+      "common": "Chile"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cl.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "CL"
+    },
+    "coordinates": {
+      "lat": -30,
+      "lng": -71
+    }
+  },
+  {
+    "names": {
+      "common": "China"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cn.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "CN"
+    },
+    "coordinates": {
+      "lat": 35,
+      "lng": 105
+    }
+  },
+  {
+    "names": {
+      "common": "Colombia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/co.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "CO"
+    },
+    "coordinates": {
+      "lat": 4,
+      "lng": -72
+    }
+  },
+  {
+    "names": {
+      "common": "Comoros"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/km.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "KM"
+    },
+    "coordinates": {
+      "lat": -12.16666666,
+      "lng": 44.25
+    }
+  },
+  {
+    "names": {
+      "common": "Congo"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cg.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "CG"
+    },
+    "coordinates": {
+      "lat": -1,
+      "lng": 15
+    }
+  },
+  {
+    "names": {
+      "common": "Costa Rica"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cr.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "CR"
+    },
+    "coordinates": {
+      "lat": 10,
+      "lng": -84
+    }
+  },
+  {
+    "names": {
+      "common": "Croatia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/hr.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "HR"
+    },
+    "coordinates": {
+      "lat": 45.16666666,
+      "lng": 15.5
+    }
+  },
+  {
+    "names": {
+      "common": "Cuba"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cu.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "CU"
+    },
+    "coordinates": {
+      "lat": 21.5,
+      "lng": -80
+    }
+  },
+  {
+    "names": {
+      "common": "Cyprus"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cy.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "CY"
+    },
+    "coordinates": {
+      "lat": 35,
+      "lng": 33
+    }
+  },
+  {
+    "names": {
+      "common": "Czechia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cz.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "CZ"
+    },
+    "coordinates": {
+      "lat": 49.75,
+      "lng": 15.5
+    }
+  },
+  {
+    "names": {
+      "common": "Denmark"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/dk.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "DK"
+    },
+    "coordinates": {
+      "lat": 56,
+      "lng": 10
+    }
+  },
+  {
+    "names": {
+      "common": "Djibouti"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/dj.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "DJ"
+    },
+    "coordinates": {
+      "lat": 11.5,
+      "lng": 43
+    }
+  },
+  {
+    "names": {
+      "common": "Dominica"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/dm.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "DM"
+    },
+    "coordinates": {
+      "lat": 15.41666666,
+      "lng": -61.33333333
+    }
+  },
+  {
+    "names": {
+      "common": "Dominican Republic"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/do.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "DO"
+    },
+    "coordinates": {
+      "lat": 19,
+      "lng": -70.66666666
+    }
+  },
+  {
+    "names": {
+      "common": "DR Congo"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/cd.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "CD"
+    },
+    "coordinates": {
+      "lat": 0,
+      "lng": 25
+    }
+  },
+  {
+    "names": {
+      "common": "Ecuador"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ec.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "EC"
+    },
+    "coordinates": {
+      "lat": -2,
+      "lng": -77.5
+    }
+  },
+  {
+    "names": {
+      "common": "Egypt"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/eg.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "EG"
+    },
+    "coordinates": {
+      "lat": 27,
+      "lng": 30
+    }
+  },
+  {
+    "names": {
+      "common": "El Salvador"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sv.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "SV"
+    },
+    "coordinates": {
+      "lat": 13.83333333,
+      "lng": -88.91666666
+    }
+  },
+  {
+    "names": {
+      "common": "Equatorial Guinea"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/gq.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "GQ"
+    },
+    "coordinates": {
+      "lat": 2,
+      "lng": 10
+    }
+  },
+  {
+    "names": {
+      "common": "Eritrea"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/er.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "ER"
+    },
+    "coordinates": {
+      "lat": 15,
+      "lng": 39
+    }
+  },
+  {
+    "names": {
+      "common": "Estonia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ee.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "EE"
+    },
+    "coordinates": {
+      "lat": 59,
+      "lng": 26
+    }
+  },
+  {
+    "names": {
+      "common": "Eswatini"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sz.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "SZ"
+    },
+    "coordinates": {
+      "lat": -26.5,
+      "lng": 31.5
+    }
+  },
+  {
+    "names": {
+      "common": "Ethiopia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/et.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "ET"
+    },
+    "coordinates": {
+      "lat": 8,
+      "lng": 38
+    }
+  },
+  {
+    "names": {
+      "common": "Fiji"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/fj.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "FJ"
+    },
+    "coordinates": {
+      "lat": -18,
+      "lng": 175
+    }
+  },
+  {
+    "names": {
+      "common": "Finland"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/fi.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "FI"
+    },
+    "coordinates": {
+      "lat": 64,
+      "lng": 26
+    }
+  },
+  {
+    "names": {
+      "common": "France"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/fr.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "FR"
+    },
+    "coordinates": {
+      "lat": 46,
+      "lng": 2
+    }
+  },
+  {
+    "names": {
+      "common": "Gabon"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ga.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "GA"
+    },
+    "coordinates": {
+      "lat": -1,
+      "lng": 11.75
+    }
+  },
+  {
+    "names": {
+      "common": "Gambia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/gm.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "GM"
+    },
+    "coordinates": {
+      "lat": 13.46666666,
+      "lng": -16.56666666
+    }
+  },
+  {
+    "names": {
+      "common": "Georgia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ge.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "GE"
+    },
+    "coordinates": {
+      "lat": 42,
+      "lng": 43.5
+    }
+  },
+  {
+    "names": {
+      "common": "Germany"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/de.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "DE"
+    },
+    "coordinates": {
+      "lat": 51,
+      "lng": 9
+    }
+  },
+  {
+    "names": {
+      "common": "Ghana"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/gh.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "GH"
+    },
+    "coordinates": {
+      "lat": 8,
+      "lng": -2
+    }
+  },
+  {
+    "names": {
+      "common": "Greece"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/gr.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "GR"
+    },
+    "coordinates": {
+      "lat": 39,
+      "lng": 22
+    }
+  },
+  {
+    "names": {
+      "common": "Grenada"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/gd.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "GD"
+    },
+    "coordinates": {
+      "lat": 12.11666666,
+      "lng": -61.66666666
+    }
+  },
+  {
+    "names": {
+      "common": "Guatemala"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/gt.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "GT"
+    },
+    "coordinates": {
+      "lat": 15.5,
+      "lng": -90.25
+    }
+  },
+  {
+    "names": {
+      "common": "Guinea"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/gn.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "GN"
+    },
+    "coordinates": {
+      "lat": 11,
+      "lng": -10
+    }
+  },
+  {
+    "names": {
+      "common": "Guinea-Bissau"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/gw.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "GW"
+    },
+    "coordinates": {
+      "lat": 12,
+      "lng": -15
+    }
+  },
+  {
+    "names": {
+      "common": "Guyana"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/gy.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "GY"
+    },
+    "coordinates": {
+      "lat": 5,
+      "lng": -59
+    }
+  },
+  {
+    "names": {
+      "common": "Haiti"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ht.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "HT"
+    },
+    "coordinates": {
+      "lat": 19,
+      "lng": -72.41666666
+    }
+  },
+  {
+    "names": {
+      "common": "Honduras"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/hn.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "HN"
+    },
+    "coordinates": {
+      "lat": 15,
+      "lng": -86.5
+    }
+  },
+  {
+    "names": {
+      "common": "Hong Kong"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/hk.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "HK"
+    },
+    "coordinates": {
+      "lat": 22.267,
+      "lng": 114.188
+    }
+  },
+  {
+    "names": {
+      "common": "Hungary"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/hu.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "HU"
+    },
+    "coordinates": {
+      "lat": 47,
+      "lng": 20
+    }
+  },
+  {
+    "names": {
+      "common": "Iceland"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/is.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "IS"
+    },
+    "coordinates": {
+      "lat": 65,
+      "lng": -18
+    }
+  },
+  {
+    "names": {
+      "common": "India"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/in.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "IN"
+    },
+    "coordinates": {
+      "lat": 20,
+      "lng": 77
+    }
+  },
+  {
+    "names": {
+      "common": "Indonesia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/id.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "ID"
+    },
+    "coordinates": {
+      "lat": -5,
+      "lng": 120
+    }
+  },
+  {
+    "names": {
+      "common": "Iran"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ir.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "IR"
+    },
+    "coordinates": {
+      "lat": 32,
+      "lng": 53
+    }
+  },
+  {
+    "names": {
+      "common": "Iraq"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/iq.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "IQ"
+    },
+    "coordinates": {
+      "lat": 33,
+      "lng": 44
+    }
+  },
+  {
+    "names": {
+      "common": "Ireland"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ie.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "IE"
+    },
+    "coordinates": {
+      "lat": 53,
+      "lng": -8
+    }
+  },
+  {
+    "names": {
+      "common": "Israel"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/il.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "IL"
+    },
+    "coordinates": {
+      "lat": 31.47,
+      "lng": 35.13
+    }
+  },
+  {
+    "names": {
+      "common": "Italy"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/it.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "IT"
+    },
+    "coordinates": {
+      "lat": 42.83333333,
+      "lng": 12.83333333
+    }
+  },
+  {
+    "names": {
+      "common": "Ivory Coast"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ci.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "CI"
+    },
+    "coordinates": {
+      "lat": 8,
+      "lng": -5
+    }
+  },
+  {
+    "names": {
+      "common": "Jamaica"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/jm.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "JM"
+    },
+    "coordinates": {
+      "lat": 18.25,
+      "lng": -77.5
+    }
+  },
+  {
+    "names": {
+      "common": "Japan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/jp.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "JP"
+    },
+    "coordinates": {
+      "lat": 36,
+      "lng": 138
+    }
+  },
+  {
+    "names": {
+      "common": "Jordan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/jo.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "JO"
+    },
+    "coordinates": {
+      "lat": 31,
+      "lng": 36
+    }
+  },
+  {
+    "names": {
+      "common": "Kazakhstan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/kz.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "KZ"
+    },
+    "coordinates": {
+      "lat": 48,
+      "lng": 68
+    }
+  },
+  {
+    "names": {
+      "common": "Kenya"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ke.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "KE"
+    },
+    "coordinates": {
+      "lat": 1,
+      "lng": 38
+    }
+  },
+  {
+    "names": {
+      "common": "Kiribati"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ki.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "KI"
+    },
+    "coordinates": {
+      "lat": 1.41666666,
+      "lng": 173
+    }
+  },
+  {
+    "names": {
+      "common": "Kuwait"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/kw.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "KW"
+    },
+    "coordinates": {
+      "lat": 29.5,
+      "lng": 45.75
+    }
+  },
+  {
+    "names": {
+      "common": "Kyrgyzstan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/kg.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "KG"
+    },
+    "coordinates": {
+      "lat": 41,
+      "lng": 75
+    }
+  },
+  {
+    "names": {
+      "common": "Laos"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/la.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "LA"
+    },
+    "coordinates": {
+      "lat": 18,
+      "lng": 105
+    }
+  },
+  {
+    "names": {
+      "common": "Latvia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/lv.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "LV"
+    },
+    "coordinates": {
+      "lat": 57,
+      "lng": 25
+    }
+  },
+  {
+    "names": {
+      "common": "Lebanon"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/lb.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "LB"
+    },
+    "coordinates": {
+      "lat": 33.83333333,
+      "lng": 35.83333333
+    }
+  },
+  {
+    "names": {
+      "common": "Lesotho"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ls.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "LS"
+    },
+    "coordinates": {
+      "lat": -29.5,
+      "lng": 28.5
+    }
+  },
+  {
+    "names": {
+      "common": "Liberia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/lr.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "LR"
+    },
+    "coordinates": {
+      "lat": 6.5,
+      "lng": -9.5
+    }
+  },
+  {
+    "names": {
+      "common": "Libya"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ly.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "LY"
+    },
+    "coordinates": {
+      "lat": 25,
+      "lng": 17
+    }
+  },
+  {
+    "names": {
+      "common": "Liechtenstein"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/li.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "LI"
+    },
+    "coordinates": {
+      "lat": 47.26666666,
+      "lng": 9.53333333
+    }
+  },
+  {
+    "names": {
+      "common": "Lithuania"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/lt.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "LT"
+    },
+    "coordinates": {
+      "lat": 56,
+      "lng": 24
+    }
+  },
+  {
+    "names": {
+      "common": "Luxembourg"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/lu.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "LU"
+    },
+    "coordinates": {
+      "lat": 49.75,
+      "lng": 6.16666666
+    }
+  },
+  {
+    "names": {
+      "common": "Madagascar"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mg.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "MG"
+    },
+    "coordinates": {
+      "lat": -20,
+      "lng": 47
+    }
+  },
+  {
+    "names": {
+      "common": "Malawi"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mw.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "MW"
+    },
+    "coordinates": {
+      "lat": -13.5,
+      "lng": 34
+    }
+  },
+  {
+    "names": {
+      "common": "Malaysia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/my.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "MY"
+    },
+    "coordinates": {
+      "lat": 2.5,
+      "lng": 112.5
+    }
+  },
+  {
+    "names": {
+      "common": "Maldives"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mv.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "MV"
+    },
+    "coordinates": {
+      "lat": 3.25,
+      "lng": 73
+    }
+  },
+  {
+    "names": {
+      "common": "Mali"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ml.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "ML"
+    },
+    "coordinates": {
+      "lat": 17,
+      "lng": -4
+    }
+  },
+  {
+    "names": {
+      "common": "Malta"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mt.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "MT"
+    },
+    "coordinates": {
+      "lat": 35.83333333,
+      "lng": 14.58333333
+    }
+  },
+  {
+    "names": {
+      "common": "Marshall Islands"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mh.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "MH"
+    },
+    "coordinates": {
+      "lat": 9,
+      "lng": 168
+    }
+  },
+  {
+    "names": {
+      "common": "Mauritania"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mr.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "MR"
+    },
+    "coordinates": {
+      "lat": 20,
+      "lng": -12
+    }
+  },
+  {
+    "names": {
+      "common": "Mauritius"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mu.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "MU"
+    },
+    "coordinates": {
+      "lat": -20.28333333,
+      "lng": 57.55
+    }
+  },
+  {
+    "names": {
+      "common": "Mexico"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mx.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "MX"
+    },
+    "coordinates": {
+      "lat": 23,
+      "lng": -102
+    }
+  },
+  {
+    "names": {
+      "common": "Micronesia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/fm.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "FM"
+    },
+    "coordinates": {
+      "lat": 6.91666666,
+      "lng": 158.25
+    }
+  },
+  {
+    "names": {
+      "common": "Moldova"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/md.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "MD"
+    },
+    "coordinates": {
+      "lat": 47,
+      "lng": 29
+    }
+  },
+  {
+    "names": {
+      "common": "Monaco"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mc.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "MC"
+    },
+    "coordinates": {
+      "lat": 43.73333333,
+      "lng": 7.4
+    }
+  },
+  {
+    "names": {
+      "common": "Mongolia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mn.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "MN"
+    },
+    "coordinates": {
+      "lat": 46,
+      "lng": 105
+    }
+  },
+  {
+    "names": {
+      "common": "Montenegro"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/me.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "ME"
+    },
+    "coordinates": {
+      "lat": 42.5,
+      "lng": 19.3
+    }
+  },
+  {
+    "names": {
+      "common": "Morocco"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ma.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "MA"
+    },
+    "coordinates": {
+      "lat": 32,
+      "lng": -5
+    }
+  },
+  {
+    "names": {
+      "common": "Mozambique"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mz.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "MZ"
+    },
+    "coordinates": {
+      "lat": -18.25,
+      "lng": 35
+    }
+  },
+  {
+    "names": {
+      "common": "Myanmar"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mm.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "MM"
+    },
+    "coordinates": {
+      "lat": 22,
+      "lng": 98
+    }
+  },
+  {
+    "names": {
+      "common": "Namibia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/na.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "NA"
+    },
+    "coordinates": {
+      "lat": -22,
+      "lng": 17
+    }
+  },
+  {
+    "names": {
+      "common": "Nauru"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/nr.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "NR"
+    },
+    "coordinates": {
+      "lat": -0.53333333,
+      "lng": 166.91666666
+    }
+  },
+  {
+    "names": {
+      "common": "Nepal"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/np.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "NP"
+    },
+    "coordinates": {
+      "lat": 28,
+      "lng": 84
+    }
+  },
+  {
+    "names": {
+      "common": "Netherlands"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/nl.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "NL"
+    },
+    "coordinates": {
+      "lat": 52.5,
+      "lng": 5.75
+    }
+  },
+  {
+    "names": {
+      "common": "New Zealand"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/nz.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "NZ"
+    },
+    "coordinates": {
+      "lat": -41,
+      "lng": 174
+    }
+  },
+  {
+    "names": {
+      "common": "Nicaragua"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ni.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "NI"
+    },
+    "coordinates": {
+      "lat": 13,
+      "lng": -85
+    }
+  },
+  {
+    "names": {
+      "common": "Niger"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ne.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "NE"
+    },
+    "coordinates": {
+      "lat": 16,
+      "lng": 8
+    }
+  },
+  {
+    "names": {
+      "common": "Nigeria"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ng.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "NG"
+    },
+    "coordinates": {
+      "lat": 10,
+      "lng": 8
+    }
+  },
+  {
+    "names": {
+      "common": "North Korea"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/kp.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "KP"
+    },
+    "coordinates": {
+      "lat": 40,
+      "lng": 127
+    }
+  },
+  {
+    "names": {
+      "common": "North Macedonia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/mk.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "MK"
+    },
+    "coordinates": {
+      "lat": 41.83333333,
+      "lng": 22
+    }
+  },
+  {
+    "names": {
+      "common": "Norway"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/no.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "NO"
+    },
+    "coordinates": {
+      "lat": 62,
+      "lng": 10
+    }
+  },
+  {
+    "names": {
+      "common": "Oman"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/om.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "OM"
+    },
+    "coordinates": {
+      "lat": 21,
+      "lng": 57
+    }
+  },
+  {
+    "names": {
+      "common": "Pakistan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/pk.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "PK"
+    },
+    "coordinates": {
+      "lat": 30,
+      "lng": 70
+    }
+  },
+  {
+    "names": {
+      "common": "Palau"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/pw.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "PW"
+    },
+    "coordinates": {
+      "lat": 7.5,
+      "lng": 134.5
+    }
+  },
+  {
+    "names": {
+      "common": "Palestine"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ps.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "PS"
+    },
+    "coordinates": {
+      "lat": 31.9,
+      "lng": 35.2
+    }
+  },
+  {
+    "names": {
+      "common": "Panama"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/pa.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "PA"
+    },
+    "coordinates": {
+      "lat": 9,
+      "lng": -80
+    }
+  },
+  {
+    "names": {
+      "common": "Papua New Guinea"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/pg.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "PG"
+    },
+    "coordinates": {
+      "lat": -6,
+      "lng": 147
+    }
+  },
+  {
+    "names": {
+      "common": "Paraguay"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/py.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "PY"
+    },
+    "coordinates": {
+      "lat": -23,
+      "lng": -58
+    }
+  },
+  {
+    "names": {
+      "common": "Peru"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/pe.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "PE"
+    },
+    "coordinates": {
+      "lat": -10,
+      "lng": -76
+    }
+  },
+  {
+    "names": {
+      "common": "Philippines"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ph.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "PH"
+    },
+    "coordinates": {
+      "lat": 13,
+      "lng": 122
+    }
+  },
+  {
+    "names": {
+      "common": "Poland"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/pl.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "PL"
+    },
+    "coordinates": {
+      "lat": 52,
+      "lng": 20
+    }
+  },
+  {
+    "names": {
+      "common": "Portugal"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/pt.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "PT"
+    },
+    "coordinates": {
+      "lat": 39.5,
+      "lng": -8
+    }
+  },
+  {
+    "names": {
+      "common": "Qatar"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/qa.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "QA"
+    },
+    "coordinates": {
+      "lat": 25.5,
+      "lng": 51.25
+    }
+  },
+  {
+    "names": {
+      "common": "Romania"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ro.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "RO"
+    },
+    "coordinates": {
+      "lat": 46,
+      "lng": 25
+    }
+  },
+  {
+    "names": {
+      "common": "Russia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ru.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "RU"
+    },
+    "coordinates": {
+      "lat": 60,
+      "lng": 100
+    }
+  },
+  {
+    "names": {
+      "common": "Rwanda"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/rw.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "RW"
+    },
+    "coordinates": {
+      "lat": -2,
+      "lng": 30
+    }
+  },
+  {
+    "names": {
+      "common": "Saint Kitts and Nevis"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/kn.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "KN"
+    },
+    "coordinates": {
+      "lat": 17.33333333,
+      "lng": -62.75
+    }
+  },
+  {
+    "names": {
+      "common": "Saint Lucia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/lc.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "LC"
+    },
+    "coordinates": {
+      "lat": 13.88333333,
+      "lng": -60.96666666
+    }
+  },
+  {
+    "names": {
+      "common": "Saint Vincent and the Grenadines"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/vc.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "VC"
+    },
+    "coordinates": {
+      "lat": 13.25,
+      "lng": -61.2
+    }
+  },
+  {
+    "names": {
+      "common": "Samoa"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ws.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "WS"
+    },
+    "coordinates": {
+      "lat": -13.58333333,
+      "lng": -172.33333333
+    }
+  },
+  {
+    "names": {
+      "common": "San Marino"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sm.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "SM"
+    },
+    "coordinates": {
+      "lat": 43.76666666,
+      "lng": 12.41666666
+    }
+  },
+  {
+    "names": {
+      "common": "São Tomé and Príncipe"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/st.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "ST"
+    },
+    "coordinates": {
+      "lat": 1,
+      "lng": 7
+    }
+  },
+  {
+    "names": {
+      "common": "Saudi Arabia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sa.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "SA"
+    },
+    "coordinates": {
+      "lat": 25,
+      "lng": 45
+    }
+  },
+  {
+    "names": {
+      "common": "Senegal"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sn.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "SN"
+    },
+    "coordinates": {
+      "lat": 14,
+      "lng": -14
+    }
+  },
+  {
+    "names": {
+      "common": "Serbia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/rs.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "RS"
+    },
+    "coordinates": {
+      "lat": 44,
+      "lng": 21
+    }
+  },
+  {
+    "names": {
+      "common": "Seychelles"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sc.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "SC"
+    },
+    "coordinates": {
+      "lat": -4.58333333,
+      "lng": 55.66666666
+    }
+  },
+  {
+    "names": {
+      "common": "Sierra Leone"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sl.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "SL"
+    },
+    "coordinates": {
+      "lat": 8.5,
+      "lng": -11.5
+    }
+  },
+  {
+    "names": {
+      "common": "Singapore"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sg.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "SG"
+    },
+    "coordinates": {
+      "lat": 1.36666666,
+      "lng": 103.8
+    }
+  },
+  {
+    "names": {
+      "common": "Slovakia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sk.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "SK"
+    },
+    "coordinates": {
+      "lat": 48.66666666,
+      "lng": 19.5
+    }
+  },
+  {
+    "names": {
+      "common": "Slovenia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/si.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "SI"
+    },
+    "coordinates": {
+      "lat": 46.11666666,
+      "lng": 14.81666666
+    }
+  },
+  {
+    "names": {
+      "common": "Solomon Islands"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sb.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "SB"
+    },
+    "coordinates": {
+      "lat": -8,
+      "lng": 159
+    }
+  },
+  {
+    "names": {
+      "common": "Somalia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/so.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "SO"
+    },
+    "coordinates": {
+      "lat": 10,
+      "lng": 49
+    }
+  },
+  {
+    "names": {
+      "common": "South Africa"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/za.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "ZA"
+    },
+    "coordinates": {
+      "lat": -29,
+      "lng": 24
+    }
+  },
+  {
+    "names": {
+      "common": "South Korea"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/kr.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "KR"
+    },
+    "coordinates": {
+      "lat": 37,
+      "lng": 127.5
+    }
+  },
+  {
+    "names": {
+      "common": "South Sudan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ss.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "SS"
+    },
+    "coordinates": {
+      "lat": 7,
+      "lng": 30
+    }
+  },
+  {
+    "names": {
+      "common": "Spain"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/es.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "ES"
+    },
+    "coordinates": {
+      "lat": 40,
+      "lng": -4
+    }
+  },
+  {
+    "names": {
+      "common": "Sri Lanka"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/lk.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "LK"
+    },
+    "coordinates": {
+      "lat": 7,
+      "lng": 81
+    }
+  },
+  {
+    "names": {
+      "common": "Sudan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sd.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "SD"
+    },
+    "coordinates": {
+      "lat": 15,
+      "lng": 30
+    }
+  },
+  {
+    "names": {
+      "common": "Suriname"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sr.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "SR"
+    },
+    "coordinates": {
+      "lat": 4,
+      "lng": -56
+    }
+  },
+  {
+    "names": {
+      "common": "Sweden"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/se.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "SE"
+    },
+    "coordinates": {
+      "lat": 62,
+      "lng": 15
+    }
+  },
+  {
+    "names": {
+      "common": "Switzerland"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ch.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "CH"
+    },
+    "coordinates": {
+      "lat": 47,
+      "lng": 8
+    }
+  },
+  {
+    "names": {
+      "common": "Syria"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/sy.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "SY"
+    },
+    "coordinates": {
+      "lat": 35,
+      "lng": 38
+    }
+  },
+  {
+    "names": {
+      "common": "Taiwan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/tw.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "TW"
+    },
+    "coordinates": {
+      "lat": 23.5,
+      "lng": 121
+    }
+  },
+  {
+    "names": {
+      "common": "Tajikistan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/tj.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "TJ"
+    },
+    "coordinates": {
+      "lat": 39,
+      "lng": 71
+    }
+  },
+  {
+    "names": {
+      "common": "Tanzania"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/tz.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "TZ"
+    },
+    "coordinates": {
+      "lat": -6,
+      "lng": 35
+    }
+  },
+  {
+    "names": {
+      "common": "Thailand"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/th.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "TH"
+    },
+    "coordinates": {
+      "lat": 15,
+      "lng": 100
+    }
+  },
+  {
+    "names": {
+      "common": "Timor-Leste"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/tl.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "TL"
+    },
+    "coordinates": {
+      "lat": -8.83333333,
+      "lng": 125.91666666
+    }
+  },
+  {
+    "names": {
+      "common": "Togo"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/tg.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "TG"
+    },
+    "coordinates": {
+      "lat": 8,
+      "lng": 1.16666666
+    }
+  },
+  {
+    "names": {
+      "common": "Tonga"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/to.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "TO"
+    },
+    "coordinates": {
+      "lat": -20,
+      "lng": -175
+    }
+  },
+  {
+    "names": {
+      "common": "Trinidad and Tobago"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/tt.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "TT"
+    },
+    "coordinates": {
+      "lat": 11,
+      "lng": -61
+    }
+  },
+  {
+    "names": {
+      "common": "Tunisia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/tn.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "TN"
+    },
+    "coordinates": {
+      "lat": 34,
+      "lng": 9
+    }
+  },
+  {
+    "names": {
+      "common": "Türkiye"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/tr.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "TR"
+    },
+    "coordinates": {
+      "lat": 39,
+      "lng": 35
+    }
+  },
+  {
+    "names": {
+      "common": "Turkmenistan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/tm.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "TM"
+    },
+    "coordinates": {
+      "lat": 40,
+      "lng": 60
+    }
+  },
+  {
+    "names": {
+      "common": "Tuvalu"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/tv.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "TV"
+    },
+    "coordinates": {
+      "lat": -8,
+      "lng": 178
+    }
+  },
+  {
+    "names": {
+      "common": "Uganda"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ug.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "UG"
+    },
+    "coordinates": {
+      "lat": 1,
+      "lng": 32
+    }
+  },
+  {
+    "names": {
+      "common": "Ukraine"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ua.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "UA"
+    },
+    "coordinates": {
+      "lat": 49,
+      "lng": 32
+    }
+  },
+  {
+    "names": {
+      "common": "United Arab Emirates"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ae.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "AE"
+    },
+    "coordinates": {
+      "lat": 24,
+      "lng": 54
+    }
+  },
+  {
+    "names": {
+      "common": "United Kingdom"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/gb.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "GB"
+    },
+    "coordinates": {
+      "lat": 54,
+      "lng": -2
+    }
+  },
+  {
+    "names": {
+      "common": "United States"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/us.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "US"
+    },
+    "coordinates": {
+      "lat": 38,
+      "lng": -97
+    }
+  },
+  {
+    "names": {
+      "common": "Uruguay"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/uy.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "UY"
+    },
+    "coordinates": {
+      "lat": -33,
+      "lng": -56
+    }
+  },
+  {
+    "names": {
+      "common": "Uzbekistan"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/uz.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "UZ"
+    },
+    "coordinates": {
+      "lat": 41,
+      "lng": 64
+    }
+  },
+  {
+    "names": {
+      "common": "Vanuatu"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/vu.svg"
+    },
+    "region": "Oceania",
+    "codes": {
+      "alpha_2": "VU"
+    },
+    "coordinates": {
+      "lat": -16,
+      "lng": 167
+    }
+  },
+  {
+    "names": {
+      "common": "Vatican City"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/va.svg"
+    },
+    "region": "Europe",
+    "codes": {
+      "alpha_2": "VA"
+    },
+    "coordinates": {
+      "lat": 41.9,
+      "lng": 12.45
+    }
+  },
+  {
+    "names": {
+      "common": "Venezuela"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ve.svg"
+    },
+    "region": "Americas",
+    "codes": {
+      "alpha_2": "VE"
+    },
+    "coordinates": {
+      "lat": 8,
+      "lng": -66
+    }
+  },
+  {
+    "names": {
+      "common": "Vietnam"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/vn.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "VN"
+    },
+    "coordinates": {
+      "lat": 16.16666666,
+      "lng": 107.83333333
+    }
+  },
+  {
+    "names": {
+      "common": "Yemen"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/ye.svg"
+    },
+    "region": "Asia",
+    "codes": {
+      "alpha_2": "YE"
+    },
+    "coordinates": {
+      "lat": 15,
+      "lng": 48
+    }
+  },
+  {
+    "names": {
+      "common": "Zambia"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/zm.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "ZM"
+    },
+    "coordinates": {
+      "lat": -15,
+      "lng": 30
+    }
+  },
+  {
+    "names": {
+      "common": "Zimbabwe"
+    },
+    "flag": {
+      "url_svg": "https://flagcdn.com/zw.svg"
+    },
+    "region": "Africa",
+    "codes": {
+      "alpha_2": "ZW"
+    },
+    "coordinates": {
+      "lat": -20,
+      "lng": 30
+    }
+  }
+]
